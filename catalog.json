@@ -1,6 +1,6 @@
 ﻿{
     "language":  "es-ES",
-    "generatedAt":  "2026-03-30T14:59:58+02:00",
+    "generatedAt":  "2026-03-30T15:38:25+02:00",
     "seasons":  [
                     {
                         "slug":  "season-1",
@@ -246,6 +246,68 @@
                                              "title":  "Temporada 4 Episodio 8: Humilde",
                                              "durationSeconds":  5092,
                                              "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu7nn500nhfm0wpgmm6180/thumbnail.jpg",
+                                             "isLocked":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "slug":  "season-5",
+                        "title":  "Temporada 5",
+                        "episodes":  [
+                                         {
+                                             "videoId":  "184683621777",
+                                             "title":  "Temporada 5 Episodio 1: Entrada",
+                                             "durationSeconds":  3762,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolqurb0007fd5zpefds1tv/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621748",
+                                             "title":  "Temporada 5 Episodio 2: Casa de Cartas",
+                                             "durationSeconds":  3086,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolt4el000afd5zd6x0aeph/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621750",
+                                             "title":  "Temporada 5 Episodio 3: Lamentos",
+                                             "durationSeconds":  3519,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkoltsl8000dfd5z3luid3mg/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621752",
+                                             "title":  "Temporada 5 Episodio 4: La Misma Moneda",
+                                             "durationSeconds":  3313,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolug3o000gfd5zr8yttfm0/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621754",
+                                             "title":  "Temporada 5 Episodio 5: Por mí",
+                                             "durationSeconds":  2805,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolvlia000jfd5zrjmkq4n4/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621761",
+                                             "title":  "Temporada 5 Episodio 6: Reuniones",
+                                             "durationSeconds":  3584,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkoly7d5000mfd5z29jhmapn/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621763",
+                                             "title":  "Temporada 5 Episodio 7: Parte I de la Sala Superior",
+                                             "durationSeconds":  3740,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolz0oz000pfd5z745m0chl/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683621765",
+                                             "title":  "Temporada 5 Episodio 8: La Sala Superior Parte II",
+                                             "durationSeconds":  3718,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkolzr1h000ufd5zrdlz7cto/thumbnail.jpg",
                                              "isLocked":  false
                                          }
                                      ]
