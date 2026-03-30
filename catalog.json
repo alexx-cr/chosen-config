@@ -1,0 +1,254 @@
+﻿{
+    "language":  "es-ES",
+    "generatedAt":  "2026-03-30T14:59:58+02:00",
+    "seasons":  [
+                    {
+                        "slug":  "season-1",
+                        "title":  "Temporada 1",
+                        "episodes":  [
+                                         {
+                                             "videoId":  "184683594334",
+                                             "title":  "Temporada 1 Episodio 1: Te he llamado por tu nombre",
+                                             "durationSeconds":  3288,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkaom6vg0000bca7bhwyicjj/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594335",
+                                             "title":  "Temporada 1 Episodio 2: Shabbat",
+                                             "durationSeconds":  2351,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594335/thumbnail.png",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594336",
+                                             "title":  "Temporada 1 Episodio 3: Jesús ama a los más pequeños",
+                                             "durationSeconds":  1839,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594336/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594337",
+                                             "title":  "Temporada 1 Episodio 4: Sobre está roca edificaré",
+                                             "durationSeconds":  2943,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594337/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594338",
+                                             "title":  "Temporada 1 Episodio 5: El Regalo de Boda",
+                                             "durationSeconds":  3293,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594338/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594339",
+                                             "title":  "Temporada 1 Episodio 6: Compasión infinita",
+                                             "durationSeconds":  3127,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594339/thumbnail.png",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594340",
+                                             "title":  "Temporada 1 Episodio 7: Invitaciones",
+                                             "durationSeconds":  2244,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594340/thumbnail.png",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594341",
+                                             "title":  "Temporada 1 Episodio 8: Yo Soy el que Soy",
+                                             "durationSeconds":  3584,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594341/thumbnail.jpg",
+                                             "isLocked":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "slug":  "season-2",
+                        "title":  "Temporada 2",
+                        "episodes":  [
+                                         {
+                                             "videoId":  "184683594353",
+                                             "title":  "Temporada 2 Episodio 1: Trueno",
+                                             "durationSeconds":  3880,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594353/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594354",
+                                             "title":  "Temporada 2 Episodio 2: Te ví",
+                                             "durationSeconds":  3158,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594354/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594355",
+                                             "title":  "Temporada 2 Episodio 3: Mateo 4:24",
+                                             "durationSeconds":  2217,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594355/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594356",
+                                             "title":  "Temporada 2 Episodio 4: La oportunidad perfecta",
+                                             "durationSeconds":  3523,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594356/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594357",
+                                             "title":  "Temporada 2 Episodio 5: Espíritu",
+                                             "durationSeconds":  2867,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594357/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594358",
+                                             "title":  "Temporada 2 Episodio 6: Ilegal",
+                                             "durationSeconds":  2673,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594358/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594359",
+                                             "title":  "Temporada 2 Episodio 7: Ajuste de cuentas",
+                                             "durationSeconds":  2577,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594359/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594360",
+                                             "title":  "Temporada 2 Episodio 8: Más allá de las Montañas",
+                                             "durationSeconds":  3411,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594360/thumbnail.jpg",
+                                             "isLocked":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "slug":  "season-3",
+                        "title":  "Temporada 3",
+                        "episodes":  [
+                                         {
+                                             "videoId":  "184683594324",
+                                             "title":  "Temporada 3 Episodio 1: Regreso a casa",
+                                             "durationSeconds":  3676,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594324/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594325",
+                                             "title":  "Temporada 3 Episodio 2: De dos en dos",
+                                             "durationSeconds":  4212,
+                                             "thumbnailUrl":  "https://cas.global.ssl.fastly.net/hls-10-4/184683594325/thumbnail.png",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594326",
+                                             "title":  "Temporada 3 Episodio 3: Médico, cúrate a ti mismo",
+                                             "durationSeconds":  3186,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2ixfm0087fm0wc83r7pgg/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594327",
+                                             "title":  "Temporada 3 Episodio 4: Limpia, Parte 1",
+                                             "durationSeconds":  3531,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2k6xr008afm0w4fqd6jm9/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594328",
+                                             "title":  "Temporada 3 Episodio 5: Limpia, Parte 2",
+                                             "durationSeconds":  3334,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2kskn008dfm0wjr9c08u7/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594331",
+                                             "title":  "Temporada 3 Episodio 6: Tensión en el campamento",
+                                             "durationSeconds":  4319,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2leir008gfm0wzcm4r00q/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594333",
+                                             "title":  "Temporada 3 Episodio 7: Oídos que oiga",
+                                             "durationSeconds":  3885,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2lycc008jfm0w0myogdsc/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683594332",
+                                             "title":  "Season 3 Episodio 8: Sustento",
+                                             "durationSeconds":  5971,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkt2mh79008mfm0wqn47cybq/thumbnail.jpg",
+                                             "isLocked":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "slug":  "season-4",
+                        "title":  "Temporada 4",
+                        "episodes":  [
+                                         {
+                                             "videoId":  "184683596182",
+                                             "title":  "Temporada 4 Episodio 1: Promesas",
+                                             "durationSeconds":  3368,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvrh6ty00mzfm0wxdtra6vd/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596183",
+                                             "title":  "Temporada 4 Episodio 2: Confesiones",
+                                             "durationSeconds":  4833,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu559700n2fm0wntgmtlkb/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596185",
+                                             "title":  "Temporada 4 Episodio 3: La luna en sangre",
+                                             "durationSeconds":  3458,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu5pcs00n5fm0wsgcftazo/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596186",
+                                             "title":  "Temporada 4 Episodio 4: La calma que precede",
+                                             "durationSeconds":  3948,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cml5dfkkx0000be1qvu5u43r8/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596187",
+                                             "title":  "Temporada 4 Episodio 5: Sentado, Sirviendo, conspirando",
+                                             "durationSeconds":  4063,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu67m400n8fm0wd5ain7qz/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596188",
+                                             "title":  "Temporada 4 Episodio 6: Dedicación",
+                                             "durationSeconds":  3867,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu6m1700nbfm0weby52okh/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596184",
+                                             "title":  "Temporada 4 Episodio 7: La última señal",
+                                             "durationSeconds":  4412,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu756r00nefm0w1k432yui/thumbnail.jpg",
+                                             "isLocked":  false
+                                         },
+                                         {
+                                             "videoId":  "184683596189",
+                                             "title":  "Temporada 4 Episodio 8: Humilde",
+                                             "durationSeconds":  5092,
+                                             "thumbnailUrl":  "https://cdn.thechosen.media/videos/cmkvu7nn500nhfm0wpgmm6180/thumbnail.jpg",
+                                             "isLocked":  false
+                                         }
+                                     ]
+                    }
+                ]
+}
